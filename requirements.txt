@@ -1,0 +1,4 @@
+fastmcp
+tweepy
+python-dotenv
+uvicorn
